@@ -1,0 +1,63 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+   font-family: "Bona Nova SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #6ea037;
+    height: 100vh;
+
+
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    background-color: #ECE7D1;
+    width: 420px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    height: 400px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    border-radius: 25px;
+}
+
+button {
+    width: 300px;
+    height: 50px;
+    border-radius: 8px;
+    border: none;
+    font-size: 20px;
+    background: linear-gradient(44deg, #a4b854, #ffe7cc);
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+cursor: pointer;
+    padding: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+input {
+    width: 300px;
+    outline: none;
+    border-radius: 8px;
+    font-size: 20px;
+    border: none;
+    text-align: left;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 50px;
+
+}
